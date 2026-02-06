@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Peaceful Dream Project - Archive your precious social media memories forever. Free for up to 3 accounts.">
+    <meta name="keywords" content="Pixiv, Twitter, X, Archive, Download, SNS, Social Media, Backup">
+    <title>Peaceful Dream Project - Preserve Your Precious Memories Forever</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="nav-brand">
+                    <i class="fas fa-cloud"></i>
+                    <span>Peaceful Dream</span>
+                </div>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" data-i18n="nav_home">ホーム</a></li>
+                    <li><a href="#features" data-i18n="nav_features">特徴</a></li>
+                    <li><a href="#apps" data-i18n="nav_apps">アプリ</a></li>
+                    <li><a href="#pricing" data-i18n="nav_pricing">料金</a></li>
+                    <li><a href="#download" data-i18n="nav_download">ダウンロード</a></li>
+                    <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <div class="language-switcher">
+                        <button class="language-btn" id="languageBtn">
+                            <i class="fas fa-globe"></i>
+                            <span id="currentLanguage">日本語</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="language-dropdown" id="languageDropdown">
+                            <button data-lang="ja">🇯🇵 日本語</button>
+                            <button data-lang="en">🇬🇧 English</button>
+                            <button data-lang="zh-CN">🇨🇳 简体中文</button>
+                            <button data-lang="zh-TW">🇹🇼 繁體中文</button>
+                            <button data-lang="ko">🇰🇷 한국어</button>
+                            <button data-lang="ru">🇷🇺 Русский</button>
+                        </div>
+                    </div>
+
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="hero-circle hero-circle-1"></div>
+            <div class="hero-circle hero-circle-2"></div>
+            <div class="hero-circle hero-circle-3"></div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title" data-i18n="hero_title">Peaceful Dream Project</h1>
+                <p class="hero-subtitle" data-i18n="hero_subtitle">あなたの大切な思い出を、永遠に</p>
+                <p class="hero-description" data-i18n="hero_description">
+                    SNSのメディアを簡単に、安全に、美しくアーカイブ。3アカウントまで完全無料。
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#download" class="btn btn-primary btn-large" data-i18n="hero_cta_primary">
+                        今すぐ無料ダウンロード
+                    </a>
+                    <a href="#features" class="btn btn-outline btn-large" data-i18n="hero_cta_secondary">
+                        詳しく見る
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <i class="fas fa-users"></i>
+                        <div class="stat-content">
+                            <strong>2+</strong>
+                            <span>Active Users</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-download"></i>
+                        <div class="stat-content">
+                            <strong>10K+</strong>
+                            <span>Downloads</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-language"></i>
+                        <div class="stat-content">
+                            <strong>6</strong>
+                            <span>Languages</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="features_title">なぜPeaceful Dream？</h2>
+                <p data-i18n="features_subtitle">あなたの思い出を守る、3つの約束</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">💝</div>
+                    <h3 data-i18n="feature1_title">3アカウントまで無料</h3>
+                    <p data-i18n="feature1_desc">お試しではなく、本当に無料。3アカウントまでずっと無料で使えます。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3 data-i18n="feature2_title">完全自動アーカイブ</h3>
+                    <p data-i18n="feature2_desc">一度設定すれば、あとは自動。新しい投稿も自動で保存されます。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3 data-i18n="feature3_title">6言語対応</h3>
+                    <p data-i18n="feature3_desc">日本語、英語、中国語、韓国語、スペイン語、フランス語に対応。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apps Section -->
+    <section class="apps" id="apps">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="apps_title">アプリラインナップ</h2>
+                <p data-i18n="apps_subtitle">あなたのニーズに合わせて選べる2つのツール</p>
+            </div>
+
+            <div class="apps-grid">
+                <!-- Pixiv Archiver Pro -->
+                <div class="app-card">
+                    <div class="app-header">
+                        <div class="app-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="app-info">
+                            <h3 data-i18n="app_pixiv_name">Pixiv Archiver Pro</h3>
+                            <p class="app-tagline" data-i18n="app_pixiv_tagline">SSSモード - 同期型スマート・サスペンション</p>
+                        </div>
+                    </div>
+
+                    <p class="app-description" data-i18n="app_pixiv_desc">
+                        Pixivの作品を完全自動でアーカイブ。お気に入りの絵師さんの作品を、いつまでも。
+                    </p>
+
+                    <ul class="app-features">
+                        <li><i class="fas fa-check"></i> <span>完全自動ダウンロード</span></li>
+                        <li><i class="fas fa-check"></i> <span>うごイラをMP4/GIF変換</span></li>
+                        <li><i class="fas fa-check"></i> <span>作者別フォルダ整理</span></li>
+                        <li><i class="fas fa-check"></i> <span>更新分の自動チェック</span></li>
+                        <li><i class="fas fa-check"></i> <span>レート制限を賢く回避</span></li>
+                    </ul>
+
+                    <a href="#download" class="btn btn-primary" data-i18n="app_cta">無料ダウンロード</a>
+                </div>
+
+                <!-- Twitter Archiver Pro -->
+                <div class="app-card">
+                    <div class="app-header">
+                        <div class="app-icon" style="background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);">
+                            <i class="fab fa-twitter"></i>
+                        </div>
+                        <div class="app-info">
+                            <h3 data-i18n="app_twitter_name">Twitter(X) Archiver Pro</h3>
+                            <p class="app-tagline" data-i18n="app_twitter_tagline">一蓮托生モード - みんなで休んで、みんなで進む</p>
+                        </div>
+                    </div>
+
+                    <p class="app-description" data-i18n="app_twitter_desc">
+                        Twitter(X)のメディアを完全自動で収集。ブラウザ不要、完全放置でOK。
+                    </p>
+
+                    <ul class="app-features">
+                        <li><i class="fas fa-check"></i> <span>ブラウザ不要で動作</span></li>
+                        <li><i class="fas fa-check"></i> <span>過去の全メディア取得</span></li>
+                        <li><i class="fas fa-check"></i> <span>画像・動画・GIF対応</span></li>
+                        <li><i class="fas fa-check"></i> <span>アカウント別自動整理</span></li>
+                        <li><i class="fas fa-check"></i> <span>おねんね中も安心動作</span></li>
+                    </ul>
+
+                    <a href="#download" class="btn btn-primary" data-i18n="app_cta">無料ダウンロード</a>
+                </div>
+            </div>
+
+            <!-- Chrome Extension Banner -->
+            <div class="chrome-extension-banner">
+                <div class="chrome-banner-content">
+                    <div class="chrome-icon">
+                        <i class="fab fa-chrome"></i>
+                    </div>
+                    <div class="chrome-info">
+                        <h3 data-i18n="app_chrome_name">Pixiv拡張機能（無料）</h3>
+                        <p data-i18n="app_chrome_tagline">Chrome Webストアで公開中</p>
+                        <p data-i18n="app_chrome_desc">Pixivを見ながら、ワンクリックで画像をダウンロード。完全無料。</p>
+                    </div>
+                    <a href="https://chromewebstore.google.com/detail/pdp-pixiv-archiver-lite/blegpdjhgnkhefhkalgnlmbpimaiblmi" target="_blank" class="btn btn-outline" data-i18n="app_chrome_cta">
+                        Chromeウェブストアで見る
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="pricing_title">シンプルな料金プラン</h2>
+                <p data-i18n="pricing_subtitle">まずは無料で、気に入ったらアップグレード</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Free Plan -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 data-i18n="plan_free_name">無料プラン</h3>
+                        <div class="price">
+                            <span class="price-amount" data-i18n="plan_free_price">¥0</span>
+                            <span class="price-period" data-i18n="plan_free_period">永久無料</span>
+                        </div>
+                    </div>
+
+                    <div class="pricing-features">
+                        <div class="pricing-feature-highlight">
+                            <i class="fas fa-users"></i>
+                            <strong data-i18n="plan_free_accounts">3アカウント</strong>
+                        </div>
+
+                        <ul>
+                            <li><i class="fas fa-check"></i> <span data-i18n="plan_free_feature1">全機能利用可能</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="plan_free_feature2">自動更新チェック</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="plan_free_feature3">6言語対応</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="plan_free_feature4">完全自動ダウンロード</span></li>
+                        </ul>
+                    </div>
+
+                    <a href="#download" class="btn btn-outline btn-block" data-i18n="plan_free_cta">今すぐ始める</a>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="pricing-card pricing-card-featured">
+                    <div class="pricing-badge">Popular</div>
+                    <div class="pricing-header">
+                        <h3 data-i18n="plan_pro_name">プロプラン</h3>
+                        <div class="price">
+                            <span class="price-amount" data-i18n="plan_pro_price">$2.99</span>
+                            <span class="price-period" data-i18n="plan_pro_period">/月</span>
+                        </div>
+                    </div>
+
+                    <div class="pricing-features">
+                        <div class="pricing-feature-highlight">
+                            <i class="fas fa-infinity"></i>
+                            <strong data-i18n="plan_pro_accounts">無制限アカウント</strong>
+                        </div>
+
+                        <ul>
+                            <li><i class="fas fa-check"></i> <span data-i18n="plan_pro_feature1">無料プランの全機能</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="plan_pro_feature2">4アカウント以上</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="plan_pro_feature3">優先サポート</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="plan_pro_feature4">今後の新機能優先アクセス</span></li>
+                        </ul>
+                    </div>
+
+                    <a href="#download" class="btn btn-primary btn-block" data-i18n="plan_pro_cta">プロになる</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="download" id="download">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="download_title">今すぐダウンロード</h2>
+                <p data-i18n="download_subtitle">あなたの大切な思い出を、今すぐ守り始めましょう</p>
+            </div>
+
+            <div class="download-grid">
+                <!-- Windows -->
+                <div class="download-card">
+                    <div class="download-icon">
+                        <i class="fab fa-windows"></i>
+                    </div>
+                    <h3 data-i18n="download_windows">Windows版</h3>
+                    <a href="#" class="btn btn-primary">
+                        <i class="fas fa-download"></i> Download
+                    </a>
+                </div>
+
+                <!-- macOS -->
+                <div class="download-card">
+                    <div class="download-icon">
+                        <i class="fab fa-apple"></i>
+                    </div>
+                    <h3 data-i18n="download_mac">macOS版（準備中）</h3>
+                    <button class="btn btn-primary" disabled style="opacity: 0.5; cursor: not-allowed;">
+                        <i class="fas fa-clock"></i> Coming Soon
+                    </button>
+                </div>
+
+                <!-- Linux -->
+                <div class="download-card">
+                    <div class="download-icon">
+                        <i class="fab fa-linux"></i>
+                    </div>
+                    <h3 data-i18n="download_linux">Linux版（準備中）</h3>
+                    <button class="btn btn-primary" disabled style="opacity: 0.5; cursor: not-allowed;">
+                        <i class="fas fa-clock"></i> Coming Soon
+                    </button>
+                </div>
+
+                <!-- Chrome Extension -->
+                <div class="download-card">
+                    <div class="download-icon">
+                        <i class="fab fa-chrome"></i>
+                    </div>
+                    <h3 data-i18n="download_chrome">Chrome拡張機能</h3>
+                    <a href="https://chromewebstore.google.com/detail/pdp-pixiv-archiver-lite/blegpdjhgnkhefhkalgnlmbpimaiblmi" target="_blank" class="btn btn-primary">
+                        <i class="fas fa-external-link-alt"></i> Chrome Store
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="faq_title">よくある質問</h2>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-question-circle"></i>
+                        <h3 data-i18n="faq1_q">本当に無料で使えますか？</h3>
+                    </div>
+                    <p class="faq-answer" data-i18n="faq1_a">
+                        はい！3アカウントまでは、全機能を永久に無料でお使いいただけます。お試し期間ではなく、本当に無料です。
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-question-circle"></i>
+                        <h3 data-i18n="faq2_q">Chrome拡張機能とデスクトップ版の違いは？</h3>
+                    </div>
+                    <p class="faq-answer" data-i18n="faq2_a">
+                        Chrome拡張機能はブラウザで手軽に使える完全無料ツールです。デスクトップ版は完全自動で動作し、大量のメディアも安定してダウンロードできます。
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-question-circle"></i>
+                        <h3 data-i18n="faq3_q">データはどこに保存されますか？</h3>
+                    </div>
+                    <p class="faq-answer" data-i18n="faq3_a">
+                        すべてあなたのPCに保存されます。クラウドには一切アップロードされません。プライバシーは完全に守られます。
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-question-circle"></i>
+                        <h3 data-i18n="faq4_q">対応しているSNSは？</h3>
+                    </div>
+                    <p class="faq-answer" data-i18n="faq4_a">
+                        現在、PixivとTwitter(X)に対応しています。今後、Instagram、YouTube等への対応も予定しています。
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-question-circle"></i>
+                        <h3 data-i18n="faq5_q">プロプランはいつから課金されますか？</h3>
+                    </div>
+                    <p class="faq-answer" data-i18n="faq5_a">
+                        4アカウント目を追加した時点から課金が開始されます。それまでは完全無料です。
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-question-circle"></i>
+                        <h3 data-i18n="faq6_q">返金はできますか？</h3>
+                    </div>
+                    <p class="faq-answer" data-i18n="faq6_a">
+                        月額サブスクリプションのため、いつでもキャンセル可能です。次回の更新日までご利用いただけます。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <i class="fas fa-cloud"></i>
+                        <span>Peaceful Dream</span>
+                    </div>
+                    <p class="footer-tagline" data-i18n="footer_tagline">あなたの大切な思い出を、永遠に。</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-i18n="footer_links_title">リンク</h4>
+                    <ul>
+                        <li><a href="#home" data-i18n="footer_link_home">ホーム</a></li>
+                        <li><a href="#apps" data-i18n="footer_link_apps">アプリ</a></li>
+                        <li><a href="#pricing" data-i18n="footer_link_pricing">料金</a></li>
+                        <li><a href="contact.html" data-i18n="footer_link_contact">お問い合わせ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-i18n="footer_support_title">サポート</h4>
+                    <ul>
+                        <li><a href="#faq" data-i18n="footer_link_faq">FAQ</a></li>
+                        <li><a href="contact.html" data-i18n="footer_link_support">サポート</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-i18n="footer_legal_title">法的情報</h4>
+                    <ul>
+                        <li><a href="privacy.html" data-i18n="footer_link_privacy">プライバシーポリシー</a></li>
+                        <li><a href="terms.html" data-i18n="footer_link_terms">利用規約</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-i18n="footer_copyright">© 2026 Peaceful Dream Project. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

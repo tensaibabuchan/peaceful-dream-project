@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Peaceful Dream Project - お問い合わせフォーム">
+    <title>お問い合わせ - Peaceful Dream Project</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        .contact-container {
+            max-width: 800px;
+            margin: 120px auto 80px;
+            padding: 0 20px;
+        }
+
+        .contact-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .contact-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .contact-header p {
+            color: #666;
+            font-size: 1.1rem;
+        }
+
+        .contact-form {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #333;
+        }
+
+        .form-group select,
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: all 0.3s;
+        }
+
+        .form-group select:focus,
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .form-required {
+            color: #e74c3c;
+            margin-left: 3px;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+        }
+
+        .contact-info {
+            margin-top: 40px;
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .contact-info i {
+            font-size: 2rem;
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        .contact-info p {
+            color: #666;
+            margin: 10px 0;
+        }
+
+        .contact-info a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="nav-brand">
+                    <i class="fas fa-cloud"></i>
+                    <a href="index.html" style="color: inherit; text-decoration: none;"><span>Peaceful Dream</span></a>
+                </div>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html#home" data-i18n="nav_home">ホーム</a></li>
+                    <li><a href="index.html#features" data-i18n="nav_features">特徴</a></li>
+                    <li><a href="index.html#apps" data-i18n="nav_apps">アプリ</a></li>
+                    <li><a href="index.html#pricing" data-i18n="nav_pricing">料金</a></li>
+                    <li><a href="index.html#download" data-i18n="nav_download">ダウンロード</a></li>
+                    <li><a href="index.html#faq" data-i18n="nav_faq">FAQ</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <div class="language-switcher">
+                        <button class="language-btn" id="languageBtn">
+                            <i class="fas fa-globe"></i>
+                            <span id="currentLanguage">日本語</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="language-dropdown" id="languageDropdown">
+                            <button data-lang="ja">🇯🇵 日本語</button>
+                            <button data-lang="en">🇬🇧 English</button>
+                            <button data-lang="zh-CN">🇨🇳 简体中文</button>
+                            <button data-lang="zh-TW">🇹🇼 繁體中文</button>
+                            <button data-lang="ko">🇰🇷 한국어</button>
+                            <button data-lang="ru">🇷🇺 Русский</button>
+                        </div>
+                    </div>
+
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Form -->
+    <div class="contact-container">
+        <div class="contact-header">
+            <h1>お問い合わせ</h1>
+            <p>ご質問、ご要望、不具合報告など、お気軽にお問い合わせください</p>
+        </div>
+
+        <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="form-group">
+                <label for="category">お問い合わせ種類<span class="form-required">*</span></label>
+                <select id="category" name="category" required>
+                    <option value="">選択してください</option>
+                    <option value="question">一般的な質問</option>
+                    <option value="bug">不具合・バグ報告</option>
+                    <option value="feature">機能追加・改善要望</option>
+                    <option value="business">ビジネス・提携のご相談</option>
+                    <option value="other">その他</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="name">お名前<span class="form-required">*</span></label>
+                <input type="text" id="name" name="name" required placeholder="山田 太郎">
+            </div>
+
+            <div class="form-group">
+                <label for="email">メールアドレス<span class="form-required">*</span></label>
+                <input type="email" id="email" name="email" required placeholder="example@example.com">
+            </div>
+
+            <div class="form-group">
+                <label for="subject">件名<span class="form-required">*</span></label>
+                <input type="text" id="subject" name="subject" required placeholder="お問い合わせの件名">
+            </div>
+
+            <div class="form-group">
+                <label for="message">メッセージ<span class="form-required">*</span></label>
+                <textarea id="message" name="message" required placeholder="お問い合わせ内容を詳しくご記入ください"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                <i class="fas fa-paper-plane"></i> 送信する
+            </button>
+        </form>
+
+        <div class="contact-info">
+            <i class="fas fa-envelope"></i>
+            <p>メールでの直接のお問い合わせも受け付けています</p>
+            <a href="mailto:tensai.babuchan@gmail.com">tensai.babuchan@gmail.com</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <i class="fas fa-cloud"></i>
+                        <span>Peaceful Dream</span>
+                    </div>
+                    <p class="footer-tagline" data-i18n="footer_tagline">あなたの大切な思い出を、永遠に。</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-i18n="footer_links_title">リンク</h4>
+                    <ul>
+                        <li><a href="index.html#home" data-i18n="footer_link_home">ホーム</a></li>
+                        <li><a href="index.html#apps" data-i18n="footer_link_apps">アプリ</a></li>
+                        <li><a href="index.html#pricing" data-i18n="footer_link_pricing">料金</a></li>
+                        <li><a href="contact.html" data-i18n="footer_link_contact">お問い合わせ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-i18n="footer_support_title">サポート</h4>
+                    <ul>
+                        <li><a href="index.html#faq" data-i18n="footer_link_faq">FAQ</a></li>
+                        <li><a href="contact.html" data-i18n="footer_link_support">サポート</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-i18n="footer_legal_title">法的情報</h4>
+                    <ul>
+                        <li><a href="privacy.html" data-i18n="footer_link_privacy">プライバシーポリシー</a></li>
+                        <li><a href="terms.html" data-i18n="footer_link_terms">利用規約</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-i18n="footer_copyright">© 2026 Peaceful Dream Project. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
